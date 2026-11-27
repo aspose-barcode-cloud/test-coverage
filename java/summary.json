@@ -1,13 +1,13 @@
 {
   "format": "jacoco",
   "report": "jacoco.xml",
-  "percent": 82.82,
-  "covered": 1971,
-  "total": 2380,
+  "percent": 80.95,
+  "covered": 2031,
+  "total": 2509,
   "threshold": 80.0,
   "sdk": "java",
   "repository": "aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Java",
-  "commit": "b1de4a4b4ab939ba5b21287f338df083d9b93b54",
-  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Java/actions/runs/43020365134",
-  "published_at": "2026-11-11T12:28:23Z"
+  "commit": "ce7c0ac83f45b7399d1f0896398571bb75705d4d",
+  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Java/actions/runs/46010321766",
+  "published_at": "2026-11-27T14:18:52Z"
 }
