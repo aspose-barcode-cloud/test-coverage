@@ -1,13 +1,13 @@
 {
   "format": "lcov",
   "report": "lcov.info",
-  "percent": 85.39,
-  "covered": 795,
-  "total": 931,
+  "percent": 85.64,
+  "covered": 817,
+  "total": 954,
   "threshold": 80.0,
   "sdk": "node",
   "repository": "aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Node.js",
-  "commit": "d41186ae798c42cd7b997a3e3e9b5948ca2a3638",
-  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Node.js/actions/runs/43026058835",
-  "published_at": "2026-11-11T13:07:22Z"
+  "commit": "0ac14ff0f366f5967a60cc248572291333b64cc1",
+  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Node.js/actions/runs/46007206496",
+  "published_at": "2026-11-27T13:28:55Z"
 }
