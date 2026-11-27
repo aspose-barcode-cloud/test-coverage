@@ -1,13 +1,13 @@
 {
   "format": "go",
   "report": "coverage.out",
-  "percent": 80.37,
-  "covered": 602,
-  "total": 749,
+  "percent": 81.27,
+  "covered": 642,
+  "total": 790,
   "threshold": 80.0,
   "sdk": "go",
   "repository": "aspose-barcode-cloud/aspose-barcode-cloud-go",
-  "commit": "8878d7b8fab168fd5297c9aca90bea28b632dc90",
-  "run_url": "https://github.com/aspose-barcode-cloud/aspose-barcode-cloud-go/actions/runs/43020554561",
-  "published_at": "2026-11-11T12:28:33Z"
+  "commit": "9a61b38ffdc7c7157dacf65981d02ee870c29ff2",
+  "run_url": "https://github.com/aspose-barcode-cloud/aspose-barcode-cloud-go/actions/runs/46007189783",
+  "published_at": "2026-11-27T13:28:03Z"
 }
