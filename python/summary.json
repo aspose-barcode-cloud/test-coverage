@@ -1,13 +1,13 @@
 {
   "format": "cobertura",
   "report": "coverage.xml",
-  "percent": 88.15,
-  "covered": 2760,
-  "total": 3131,
+  "percent": 91.1,
+  "covered": 2458,
+  "total": 2698,
   "threshold": 80.0,
   "sdk": "python",
   "repository": "aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Python",
-  "commit": "8f39e01d54f5a63e777651a64bb269674e3afb56",
-  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Python/actions/runs/43021021901",
-  "published_at": "2026-11-11T12:32:16Z"
+  "commit": "442dce7a39c23976e5dd61fc7dd1c16c8b6f5646",
+  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Python/actions/runs/46007240724",
+  "published_at": "2026-11-27T13:29:11Z"
 }
