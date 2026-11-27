@@ -1,13 +1,13 @@
 {
   "format": "cobertura",
   "report": "coverage.net10.0.cobertura.xml",
-  "percent": 84.69,
-  "covered": 1040,
-  "total": 1228,
+  "percent": 83.98,
+  "covered": 1059,
+  "total": 1261,
   "threshold": 80.0,
   "sdk": "dotnet",
   "repository": "aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-.NET",
-  "commit": "053af0203a41ef9d2bbfef032fc96ffd8a24ac92",
-  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-.NET/actions/runs/43025608774",
-  "published_at": "2026-11-11T13:03:40Z"
+  "commit": "af5f354442359aec9d9843d67697b7534ba61e30",
+  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-.NET/actions/runs/46007174294",
+  "published_at": "2026-11-27T13:27:51Z"
 }
