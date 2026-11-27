@@ -1,13 +1,13 @@
 {
   "format": "lcov",
   "report": "lcov.info",
-  "percent": 94.7,
-  "covered": 2697,
-  "total": 2848,
+  "percent": 94.15,
+  "covered": 2753,
+  "total": 2924,
   "threshold": 80.0,
   "sdk": "swift",
   "repository": "aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Swift",
-  "commit": "f0ec9d1589fdc64a3e353230fa7a20aca9977044",
-  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Swift/actions/runs/43020617131",
-  "published_at": "2026-11-11T12:30:44Z"
+  "commit": "1f9cd2978a67d01b07e7e17a1fec905f7877f2e4",
+  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-Swift/actions/runs/46007258540",
+  "published_at": "2026-11-27T13:30:19Z"
 }
