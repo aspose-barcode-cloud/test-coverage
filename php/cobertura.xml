@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE coverage SYSTEM "http://cobertura.sourceforge.net/xml/coverage-04.dtd">
-<coverage line-rate="0.80398162327718" branch-rate="0" lines-covered="2100" lines-valid="2612" branches-covered="0" branches-valid="0" complexity="1251" version="0.4" timestamp="1796213240">
+<coverage line-rate="0.80687022900763" branch-rate="0" lines-covered="2114" lines-valid="2620" branches-covered="0" branches-valid="0" complexity="1273" version="0.4" timestamp="1796218668">
   <sources>
     <source>/home/runner/work/Aspose.BarCode-Cloud-SDK-for-PHP/Aspose.BarCode-Cloud-SDK-for-PHP/src/Aspose/BarCode</source>
   </sources>
@@ -2477,9 +2477,9 @@
         </class>
       </classes>
     </package>
-    <package name="Model/BarcodeImageParams.php" line-rate="0.89855072463768" branch-rate="0" complexity="53">
+    <package name="Model/BarcodeImageParams.php" line-rate="0.89855072463768" branch-rate="0" complexity="55">
       <classes>
-        <class name="Aspose\BarCode\Model\BarcodeImageParams" filename="Model/BarcodeImageParams.php" line-rate="0.89855072463768" branch-rate="0" complexity="53">
+        <class name="Aspose\BarCode\Model\BarcodeImageParams" filename="Model/BarcodeImageParams.php" line-rate="0.89855072463768" branch-rate="0" complexity="55">
           <methods>
             <method name="swaggerTypes" signature="" line-rate="1" branch-rate="0" complexity="1">
               <lines>
@@ -2513,34 +2513,34 @@
             </method>
             <method name="__construct" signature="?array $data" line-rate="1" branch-rate="0" complexity="10">
               <lines>
-                <line number="192" hits="8"/>
-                <line number="193" hits="8"/>
-                <line number="194" hits="8"/>
-                <line number="195" hits="8"/>
-                <line number="196" hits="8"/>
-                <line number="197" hits="8"/>
-                <line number="198" hits="8"/>
-                <line number="199" hits="8"/>
-                <line number="200" hits="8"/>
+                <line number="192" hits="9"/>
+                <line number="193" hits="9"/>
+                <line number="194" hits="9"/>
+                <line number="195" hits="9"/>
+                <line number="196" hits="9"/>
+                <line number="197" hits="9"/>
+                <line number="198" hits="9"/>
+                <line number="199" hits="9"/>
+                <line number="200" hits="9"/>
               </lines>
             </method>
             <method name="listInvalidProperties" signature="" line-rate="0.66666666666667" branch-rate="0" complexity="5">
               <lines>
-                <line number="210" hits="1"/>
-                <line number="212" hits="1"/>
+                <line number="210" hits="2"/>
+                <line number="212" hits="2"/>
                 <line number="213" hits="0"/>
-                <line number="216" hits="1"/>
+                <line number="216" hits="2"/>
                 <line number="217" hits="0"/>
-                <line number="220" hits="1"/>
+                <line number="220" hits="2"/>
               </lines>
             </method>
-            <method name="valid" signature="" line-rate="0.6" branch-rate="0" complexity="3">
+            <method name="valid" signature="" line-rate="0.6" branch-rate="0" complexity="5">
               <lines>
-                <line number="231" hits="1"/>
+                <line number="231" hits="2"/>
                 <line number="232" hits="0"/>
-                <line number="234" hits="1"/>
+                <line number="234" hits="2"/>
                 <line number="235" hits="0"/>
-                <line number="237" hits="1"/>
+                <line number="237" hits="2"/>
               </lines>
             </method>
             <method name="getImageFormat" signature="" line-rate="1" branch-rate="0" complexity="1">
@@ -2686,26 +2686,26 @@
             <line number="150" hits="1"/>
             <line number="160" hits="5"/>
             <line number="170" hits="1"/>
-            <line number="192" hits="8"/>
-            <line number="193" hits="8"/>
-            <line number="194" hits="8"/>
-            <line number="195" hits="8"/>
-            <line number="196" hits="8"/>
-            <line number="197" hits="8"/>
-            <line number="198" hits="8"/>
-            <line number="199" hits="8"/>
-            <line number="200" hits="8"/>
-            <line number="210" hits="1"/>
-            <line number="212" hits="1"/>
+            <line number="192" hits="9"/>
+            <line number="193" hits="9"/>
+            <line number="194" hits="9"/>
+            <line number="195" hits="9"/>
+            <line number="196" hits="9"/>
+            <line number="197" hits="9"/>
+            <line number="198" hits="9"/>
+            <line number="199" hits="9"/>
+            <line number="200" hits="9"/>
+            <line number="210" hits="2"/>
+            <line number="212" hits="2"/>
             <line number="213" hits="0"/>
-            <line number="216" hits="1"/>
+            <line number="216" hits="2"/>
             <line number="217" hits="0"/>
-            <line number="220" hits="1"/>
-            <line number="231" hits="1"/>
+            <line number="220" hits="2"/>
+            <line number="231" hits="2"/>
             <line number="232" hits="0"/>
-            <line number="234" hits="1"/>
+            <line number="234" hits="2"/>
             <line number="235" hits="0"/>
-            <line number="237" hits="1"/>
+            <line number="237" hits="2"/>
             <line number="248" hits="5"/>
             <line number="260" hits="3"/>
             <line number="262" hits="3"/>
@@ -3065,9 +3065,9 @@
         </class>
       </classes>
     </package>
-    <package name="Model/BatchGenerateItem.php" line-rate="0.24444444444444" branch-rate="0" complexity="34">
+    <package name="Model/BatchGenerateItem.php" line-rate="0.33333333333333" branch-rate="0" complexity="36">
       <classes>
-        <class name="Aspose\BarCode\Model\BatchGenerateItem" filename="Model/BatchGenerateItem.php" line-rate="0.24444444444444" branch-rate="0" complexity="34">
+        <class name="Aspose\BarCode\Model\BatchGenerateItem" filename="Model/BatchGenerateItem.php" line-rate="0.33333333333333" branch-rate="0" complexity="36">
           <methods>
             <method name="swaggerTypes" signature="" line-rate="1" branch-rate="0" complexity="1">
               <lines>
@@ -3101,8 +3101,8 @@
             </method>
             <method name="__construct" signature="?array $data" line-rate="1" branch-rate="0" complexity="3">
               <lines>
-                <line number="157" hits="2"/>
-                <line number="158" hits="2"/>
+                <line number="157" hits="3"/>
+                <line number="158" hits="3"/>
               </lines>
             </method>
             <method name="listInvalidProperties" signature="" line-rate="0" branch-rate="0" complexity="6">
@@ -3117,7 +3117,7 @@
                 <line number="181" hits="0"/>
               </lines>
             </method>
-            <method name="valid" signature="" line-rate="0" branch-rate="0" complexity="4">
+            <method name="valid" signature="" line-rate="0" branch-rate="0" complexity="6">
               <lines>
                 <line number="192" hits="0"/>
                 <line number="193" hits="0"/>
@@ -3133,14 +3133,14 @@
                 <line number="212" hits="1"/>
               </lines>
             </method>
-            <method name="setFileName" signature="$file_name" line-rate="0" branch-rate="0" complexity="5">
+            <method name="setFileName" signature="$file_name" line-rate="0.66666666666667" branch-rate="0" complexity="5">
               <lines>
-                <line number="224" hits="0"/>
+                <line number="224" hits="1"/>
                 <line number="225" hits="0"/>
-                <line number="227" hits="0"/>
+                <line number="227" hits="1"/>
                 <line number="228" hits="0"/>
-                <line number="231" hits="0"/>
-                <line number="233" hits="0"/>
+                <line number="231" hits="1"/>
+                <line number="233" hits="1"/>
               </lines>
             </method>
             <method name="getGeneration" signature="" line-rate="1" branch-rate="0" complexity="1">
@@ -3194,8 +3194,8 @@
             <line number="115" hits="1"/>
             <line number="125" hits="1"/>
             <line number="135" hits="0"/>
-            <line number="157" hits="2"/>
-            <line number="158" hits="2"/>
+            <line number="157" hits="3"/>
+            <line number="158" hits="3"/>
             <line number="168" hits="0"/>
             <line number="170" hits="0"/>
             <line number="171" hits="0"/>
@@ -3212,12 +3212,12 @@
             <line number="199" hits="0"/>
             <line number="201" hits="0"/>
             <line number="212" hits="1"/>
-            <line number="224" hits="0"/>
+            <line number="224" hits="1"/>
             <line number="225" hits="0"/>
-            <line number="227" hits="0"/>
+            <line number="227" hits="1"/>
             <line number="228" hits="0"/>
-            <line number="231" hits="0"/>
-            <line number="233" hits="0"/>
+            <line number="231" hits="1"/>
+            <line number="233" hits="1"/>
             <line number="243" hits="2"/>
             <line number="255" hits="1"/>
             <line number="257" hits="1"/>
@@ -3237,9 +3237,9 @@
         </class>
       </classes>
     </package>
-    <package name="Model/BatchGenerateRequest.php" line-rate="0.28888888888889" branch-rate="0" complexity="30">
+    <package name="Model/BatchGenerateRequest.php" line-rate="0.31914893617021" branch-rate="0" complexity="33">
       <classes>
-        <class name="Aspose\BarCode\Model\BatchGenerateRequest" filename="Model/BatchGenerateRequest.php" line-rate="0.28888888888889" branch-rate="0" complexity="30">
+        <class name="Aspose\BarCode\Model\BatchGenerateRequest" filename="Model/BatchGenerateRequest.php" line-rate="0.31914893617021" branch-rate="0" complexity="33">
           <methods>
             <method name="swaggerTypes" signature="" line-rate="1" branch-rate="0" complexity="1">
               <lines>
@@ -3273,11 +3273,11 @@
             </method>
             <method name="__construct" signature="?array $data" line-rate="1" branch-rate="0" complexity="3">
               <lines>
-                <line number="157" hits="1"/>
-                <line number="158" hits="1"/>
+                <line number="157" hits="2"/>
+                <line number="158" hits="2"/>
               </lines>
             </method>
-            <method name="listInvalidProperties" signature="" line-rate="0" branch-rate="0" complexity="4">
+            <method name="listInvalidProperties" signature="" line-rate="0" branch-rate="0" complexity="6">
               <lines>
                 <line number="168" hits="0"/>
                 <line number="170" hits="0"/>
@@ -3316,46 +3316,48 @@
                 <line number="236" hits="1"/>
               </lines>
             </method>
-            <method name="setItems" signature="$items" line-rate="0" branch-rate="0" complexity="3">
+            <method name="setItems" signature="$items" line-rate="0.25" branch-rate="0" complexity="4">
               <lines>
-                <line number="249" hits="0"/>
-                <line number="250" hits="0"/>
+                <line number="248" hits="1"/>
+                <line number="249" hits="1"/>
                 <line number="252" hits="0"/>
                 <line number="253" hits="0"/>
                 <line number="255" hits="0"/>
-                <line number="257" hits="0"/>
+                <line number="256" hits="0"/>
+                <line number="258" hits="0"/>
+                <line number="260" hits="0"/>
               </lines>
             </method>
             <method name="offsetExists" signature="$offset" line-rate="0" branch-rate="0" complexity="1">
               <lines>
-                <line number="269" hits="0"/>
+                <line number="272" hits="0"/>
               </lines>
             </method>
             <method name="offsetGet" signature="$offset" line-rate="0" branch-rate="0" complexity="1">
               <lines>
-                <line number="282" hits="0"/>
+                <line number="285" hits="0"/>
               </lines>
             </method>
             <method name="offsetSet" signature="$offset, $value" line-rate="0" branch-rate="0" complexity="2">
               <lines>
-                <line number="295" hits="0"/>
-                <line number="296" hits="0"/>
                 <line number="298" hits="0"/>
+                <line number="299" hits="0"/>
+                <line number="301" hits="0"/>
               </lines>
             </method>
             <method name="offsetUnset" signature="$offset" line-rate="0" branch-rate="0" complexity="1">
               <lines>
-                <line number="311" hits="0"/>
+                <line number="314" hits="0"/>
               </lines>
             </method>
             <method name="__toString" signature="" line-rate="0.83333333333333" branch-rate="0" complexity="2">
               <lines>
-                <line number="321" hits="1"/>
-                <line number="322" hits="1"/>
-                <line number="323" hits="1"/>
                 <line number="324" hits="1"/>
                 <line number="325" hits="1"/>
-                <line number="328" hits="0"/>
+                <line number="326" hits="1"/>
+                <line number="327" hits="1"/>
+                <line number="328" hits="1"/>
+                <line number="331" hits="0"/>
               </lines>
             </method>
           </methods>
@@ -3366,8 +3368,8 @@
             <line number="115" hits="0"/>
             <line number="125" hits="1"/>
             <line number="135" hits="0"/>
-            <line number="157" hits="1"/>
-            <line number="158" hits="1"/>
+            <line number="157" hits="2"/>
+            <line number="158" hits="2"/>
             <line number="168" hits="0"/>
             <line number="170" hits="0"/>
             <line number="171" hits="0"/>
@@ -3387,24 +3389,26 @@
             <line number="224" hits="0"/>
             <line number="226" hits="0"/>
             <line number="236" hits="1"/>
-            <line number="249" hits="0"/>
-            <line number="250" hits="0"/>
+            <line number="248" hits="1"/>
+            <line number="249" hits="1"/>
             <line number="252" hits="0"/>
             <line number="253" hits="0"/>
             <line number="255" hits="0"/>
-            <line number="257" hits="0"/>
-            <line number="269" hits="0"/>
-            <line number="282" hits="0"/>
-            <line number="295" hits="0"/>
-            <line number="296" hits="0"/>
+            <line number="256" hits="0"/>
+            <line number="258" hits="0"/>
+            <line number="260" hits="0"/>
+            <line number="272" hits="0"/>
+            <line number="285" hits="0"/>
             <line number="298" hits="0"/>
-            <line number="311" hits="0"/>
-            <line number="321" hits="1"/>
-            <line number="322" hits="1"/>
-            <line number="323" hits="1"/>
+            <line number="299" hits="0"/>
+            <line number="301" hits="0"/>
+            <line number="314" hits="0"/>
             <line number="324" hits="1"/>
             <line number="325" hits="1"/>
-            <line number="328" hits="0"/>
+            <line number="326" hits="1"/>
+            <line number="327" hits="1"/>
+            <line number="328" hits="1"/>
+            <line number="331" hits="0"/>
           </lines>
         </class>
       </classes>
@@ -3573,9 +3577,9 @@
         </class>
       </classes>
     </package>
-    <package name="Model/EncodeData.php" line-rate="0.84615384615385" branch-rate="0" complexity="27">
+    <package name="Model/EncodeData.php" line-rate="0.85365853658537" branch-rate="0" complexity="29">
       <classes>
-        <class name="Aspose\BarCode\Model\EncodeData" filename="Model/EncodeData.php" line-rate="0.84615384615385" branch-rate="0" complexity="27">
+        <class name="Aspose\BarCode\Model\EncodeData" filename="Model/EncodeData.php" line-rate="0.85365853658537" branch-rate="0" complexity="29">
           <methods>
             <method name="swaggerTypes" signature="" line-rate="1" branch-rate="0" complexity="1">
               <lines>
@@ -3609,11 +3613,11 @@
             </method>
             <method name="__construct" signature="?array $data" line-rate="1" branch-rate="0" complexity="3">
               <lines>
-                <line number="157" hits="8"/>
-                <line number="158" hits="8"/>
+                <line number="157" hits="9"/>
+                <line number="158" hits="9"/>
               </lines>
             </method>
-            <method name="listInvalidProperties" signature="" line-rate="0.66666666666667" branch-rate="0" complexity="3">
+            <method name="listInvalidProperties" signature="" line-rate="0.66666666666667" branch-rate="0" complexity="4">
               <lines>
                 <line number="168" hits="1"/>
                 <line number="170" hits="1"/>
@@ -3648,44 +3652,46 @@
                 <line number="229" hits="7"/>
               </lines>
             </method>
-            <method name="setData" signature="$data" line-rate="0.75" branch-rate="0" complexity="2">
+            <method name="setData" signature="$data" line-rate="0.83333333333333" branch-rate="0" complexity="3">
               <lines>
-                <line number="242" hits="2"/>
-                <line number="243" hits="0"/>
-                <line number="246" hits="2"/>
-                <line number="248" hits="2"/>
+                <line number="241" hits="3"/>
+                <line number="242" hits="1"/>
+                <line number="245" hits="2"/>
+                <line number="246" hits="0"/>
+                <line number="249" hits="2"/>
+                <line number="251" hits="2"/>
               </lines>
             </method>
             <method name="offsetExists" signature="$offset" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="260" hits="1"/>
+                <line number="263" hits="1"/>
               </lines>
             </method>
             <method name="offsetGet" signature="$offset" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="273" hits="1"/>
+                <line number="276" hits="1"/>
               </lines>
             </method>
             <method name="offsetSet" signature="$offset, $value" line-rate="1" branch-rate="0" complexity="2">
               <lines>
-                <line number="286" hits="1"/>
-                <line number="287" hits="1"/>
                 <line number="289" hits="1"/>
+                <line number="290" hits="1"/>
+                <line number="292" hits="1"/>
               </lines>
             </method>
             <method name="offsetUnset" signature="$offset" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="302" hits="1"/>
+                <line number="305" hits="1"/>
               </lines>
             </method>
             <method name="__toString" signature="" line-rate="0.83333333333333" branch-rate="0" complexity="2">
               <lines>
-                <line number="312" hits="1"/>
-                <line number="313" hits="1"/>
-                <line number="314" hits="1"/>
                 <line number="315" hits="1"/>
                 <line number="316" hits="1"/>
-                <line number="319" hits="0"/>
+                <line number="317" hits="1"/>
+                <line number="318" hits="1"/>
+                <line number="319" hits="1"/>
+                <line number="322" hits="0"/>
               </lines>
             </method>
           </methods>
@@ -3696,8 +3702,8 @@
             <line number="115" hits="2"/>
             <line number="125" hits="6"/>
             <line number="135" hits="1"/>
-            <line number="157" hits="8"/>
-            <line number="158" hits="8"/>
+            <line number="157" hits="9"/>
+            <line number="158" hits="9"/>
             <line number="168" hits="1"/>
             <line number="170" hits="1"/>
             <line number="171" hits="0"/>
@@ -3713,22 +3719,24 @@
             <line number="217" hits="1"/>
             <line number="219" hits="1"/>
             <line number="229" hits="7"/>
-            <line number="242" hits="2"/>
-            <line number="243" hits="0"/>
-            <line number="246" hits="2"/>
-            <line number="248" hits="2"/>
-            <line number="260" hits="1"/>
-            <line number="273" hits="1"/>
-            <line number="286" hits="1"/>
-            <line number="287" hits="1"/>
+            <line number="241" hits="3"/>
+            <line number="242" hits="1"/>
+            <line number="245" hits="2"/>
+            <line number="246" hits="0"/>
+            <line number="249" hits="2"/>
+            <line number="251" hits="2"/>
+            <line number="263" hits="1"/>
+            <line number="276" hits="1"/>
             <line number="289" hits="1"/>
-            <line number="302" hits="1"/>
-            <line number="312" hits="1"/>
-            <line number="313" hits="1"/>
-            <line number="314" hits="1"/>
+            <line number="290" hits="1"/>
+            <line number="292" hits="1"/>
+            <line number="305" hits="1"/>
             <line number="315" hits="1"/>
             <line number="316" hits="1"/>
-            <line number="319" hits="0"/>
+            <line number="317" hits="1"/>
+            <line number="318" hits="1"/>
+            <line number="319" hits="1"/>
+            <line number="322" hits="0"/>
           </lines>
         </class>
       </classes>
@@ -4001,9 +4009,9 @@
         </class>
       </classes>
     </package>
-    <package name="Model/Pdf417Params.php" line-rate="0.81188118811881" branch-rate="0" complexity="79">
+    <package name="Model/Pdf417Params.php" line-rate="0.81188118811881" branch-rate="0" complexity="85">
       <classes>
-        <class name="Aspose\BarCode\Model\Pdf417Params" filename="Model/Pdf417Params.php" line-rate="0.81188118811881" branch-rate="0" complexity="79">
+        <class name="Aspose\BarCode\Model\Pdf417Params" filename="Model/Pdf417Params.php" line-rate="0.81188118811881" branch-rate="0" complexity="85">
           <methods>
             <method name="swaggerTypes" signature="" line-rate="1" branch-rate="0" complexity="1">
               <lines>
@@ -4037,52 +4045,52 @@
             </method>
             <method name="__construct" signature="?array $data" line-rate="1" branch-rate="0" complexity="12">
               <lines>
-                <line number="202" hits="5"/>
-                <line number="203" hits="5"/>
-                <line number="204" hits="5"/>
-                <line number="205" hits="5"/>
-                <line number="206" hits="5"/>
-                <line number="207" hits="5"/>
-                <line number="208" hits="5"/>
-                <line number="209" hits="5"/>
-                <line number="210" hits="5"/>
-                <line number="211" hits="5"/>
-                <line number="212" hits="5"/>
+                <line number="202" hits="6"/>
+                <line number="203" hits="6"/>
+                <line number="204" hits="6"/>
+                <line number="205" hits="6"/>
+                <line number="206" hits="6"/>
+                <line number="207" hits="6"/>
+                <line number="208" hits="6"/>
+                <line number="209" hits="6"/>
+                <line number="210" hits="6"/>
+                <line number="211" hits="6"/>
+                <line number="212" hits="6"/>
               </lines>
             </method>
             <method name="listInvalidProperties" signature="" line-rate="0.57142857142857" branch-rate="0" complexity="13">
               <lines>
-                <line number="222" hits="1"/>
-                <line number="224" hits="1"/>
+                <line number="222" hits="2"/>
+                <line number="224" hits="2"/>
                 <line number="225" hits="0"/>
-                <line number="228" hits="1"/>
+                <line number="228" hits="2"/>
                 <line number="229" hits="0"/>
-                <line number="232" hits="1"/>
+                <line number="232" hits="2"/>
                 <line number="233" hits="0"/>
-                <line number="236" hits="1"/>
+                <line number="236" hits="2"/>
                 <line number="237" hits="0"/>
-                <line number="240" hits="1"/>
+                <line number="240" hits="2"/>
                 <line number="241" hits="0"/>
-                <line number="244" hits="1"/>
+                <line number="244" hits="2"/>
                 <line number="245" hits="0"/>
-                <line number="248" hits="1"/>
+                <line number="248" hits="2"/>
               </lines>
             </method>
-            <method name="valid" signature="" line-rate="0.53846153846154" branch-rate="0" complexity="7">
+            <method name="valid" signature="" line-rate="0.53846153846154" branch-rate="0" complexity="13">
               <lines>
-                <line number="259" hits="1"/>
+                <line number="259" hits="2"/>
                 <line number="260" hits="0"/>
-                <line number="262" hits="1"/>
+                <line number="262" hits="2"/>
                 <line number="263" hits="0"/>
-                <line number="265" hits="1"/>
+                <line number="265" hits="2"/>
                 <line number="266" hits="0"/>
-                <line number="268" hits="1"/>
+                <line number="268" hits="2"/>
                 <line number="269" hits="0"/>
-                <line number="271" hits="1"/>
+                <line number="271" hits="2"/>
                 <line number="272" hits="0"/>
-                <line number="274" hits="1"/>
+                <line number="274" hits="2"/>
                 <line number="275" hits="0"/>
-                <line number="277" hits="1"/>
+                <line number="277" hits="2"/>
               </lines>
             </method>
             <method name="getPdf417EncodeMode" signature="" line-rate="1" branch-rate="0" complexity="1">
@@ -4258,44 +4266,44 @@
             <line number="160" hits="1"/>
             <line number="170" hits="4"/>
             <line number="180" hits="1"/>
-            <line number="202" hits="5"/>
-            <line number="203" hits="5"/>
-            <line number="204" hits="5"/>
-            <line number="205" hits="5"/>
-            <line number="206" hits="5"/>
-            <line number="207" hits="5"/>
-            <line number="208" hits="5"/>
-            <line number="209" hits="5"/>
-            <line number="210" hits="5"/>
-            <line number="211" hits="5"/>
-            <line number="212" hits="5"/>
-            <line number="222" hits="1"/>
-            <line number="224" hits="1"/>
+            <line number="202" hits="6"/>
+            <line number="203" hits="6"/>
+            <line number="204" hits="6"/>
+            <line number="205" hits="6"/>
+            <line number="206" hits="6"/>
+            <line number="207" hits="6"/>
+            <line number="208" hits="6"/>
+            <line number="209" hits="6"/>
+            <line number="210" hits="6"/>
+            <line number="211" hits="6"/>
+            <line number="212" hits="6"/>
+            <line number="222" hits="2"/>
+            <line number="224" hits="2"/>
             <line number="225" hits="0"/>
-            <line number="228" hits="1"/>
+            <line number="228" hits="2"/>
             <line number="229" hits="0"/>
-            <line number="232" hits="1"/>
+            <line number="232" hits="2"/>
             <line number="233" hits="0"/>
-            <line number="236" hits="1"/>
+            <line number="236" hits="2"/>
             <line number="237" hits="0"/>
-            <line number="240" hits="1"/>
+            <line number="240" hits="2"/>
             <line number="241" hits="0"/>
-            <line number="244" hits="1"/>
+            <line number="244" hits="2"/>
             <line number="245" hits="0"/>
-            <line number="248" hits="1"/>
-            <line number="259" hits="1"/>
+            <line number="248" hits="2"/>
+            <line number="259" hits="2"/>
             <line number="260" hits="0"/>
-            <line number="262" hits="1"/>
+            <line number="262" hits="2"/>
             <line number="263" hits="0"/>
-            <line number="265" hits="1"/>
+            <line number="265" hits="2"/>
             <line number="266" hits="0"/>
-            <line number="268" hits="1"/>
+            <line number="268" hits="2"/>
             <line number="269" hits="0"/>
-            <line number="271" hits="1"/>
+            <line number="271" hits="2"/>
             <line number="272" hits="0"/>
-            <line number="274" hits="1"/>
+            <line number="274" hits="2"/>
             <line number="275" hits="0"/>
-            <line number="277" hits="1"/>
+            <line number="277" hits="2"/>
             <line number="288" hits="4"/>
             <line number="300" hits="1"/>
             <line number="302" hits="1"/>
@@ -4381,9 +4389,9 @@
         </class>
       </classes>
     </package>
-    <package name="Model/QrParams.php" line-rate="0.88524590163934" branch-rate="0" complexity="47">
+    <package name="Model/QrParams.php" line-rate="0.91803278688525" branch-rate="0" complexity="49">
       <classes>
-        <class name="Aspose\BarCode\Model\QrParams" filename="Model/QrParams.php" line-rate="0.88524590163934" branch-rate="0" complexity="47">
+        <class name="Aspose\BarCode\Model\QrParams" filename="Model/QrParams.php" line-rate="0.91803278688525" branch-rate="0" complexity="49">
           <methods>
             <method name="swaggerTypes" signature="" line-rate="1" branch-rate="0" complexity="1">
               <lines>
@@ -4417,32 +4425,32 @@
             </method>
             <method name="__construct" signature="?array $data" line-rate="1" branch-rate="0" complexity="8">
               <lines>
-                <line number="182" hits="5"/>
-                <line number="183" hits="5"/>
-                <line number="184" hits="5"/>
-                <line number="185" hits="5"/>
-                <line number="186" hits="5"/>
-                <line number="187" hits="5"/>
-                <line number="188" hits="5"/>
+                <line number="182" hits="8"/>
+                <line number="183" hits="8"/>
+                <line number="184" hits="8"/>
+                <line number="185" hits="8"/>
+                <line number="186" hits="8"/>
+                <line number="187" hits="8"/>
+                <line number="188" hits="8"/>
               </lines>
             </method>
-            <method name="listInvalidProperties" signature="" line-rate="0.66666666666667" branch-rate="0" complexity="5">
+            <method name="listInvalidProperties" signature="" line-rate="0.83333333333333" branch-rate="0" complexity="5">
               <lines>
-                <line number="198" hits="1"/>
-                <line number="200" hits="1"/>
-                <line number="201" hits="0"/>
-                <line number="204" hits="1"/>
+                <line number="198" hits="3"/>
+                <line number="200" hits="3"/>
+                <line number="201" hits="1"/>
+                <line number="204" hits="3"/>
                 <line number="205" hits="0"/>
-                <line number="208" hits="1"/>
+                <line number="208" hits="3"/>
               </lines>
             </method>
-            <method name="valid" signature="" line-rate="0.6" branch-rate="0" complexity="3">
+            <method name="valid" signature="" line-rate="0.8" branch-rate="0" complexity="5">
               <lines>
-                <line number="219" hits="1"/>
-                <line number="220" hits="0"/>
-                <line number="222" hits="1"/>
+                <line number="219" hits="3"/>
+                <line number="220" hits="1"/>
+                <line number="222" hits="2"/>
                 <line number="223" hits="0"/>
-                <line number="225" hits="1"/>
+                <line number="225" hits="2"/>
               </lines>
             </method>
             <method name="getQrEncodeMode" signature="" line-rate="1" branch-rate="0" complexity="1">
@@ -4496,12 +4504,12 @@
             </method>
             <method name="setQrAspectRatio" signature="$qr_aspect_ratio" line-rate="0.66666666666667" branch-rate="0" complexity="5">
               <lines>
-                <line number="345" hits="1"/>
+                <line number="345" hits="2"/>
                 <line number="346" hits="0"/>
-                <line number="348" hits="1"/>
+                <line number="348" hits="2"/>
                 <line number="349" hits="0"/>
-                <line number="352" hits="1"/>
-                <line number="354" hits="1"/>
+                <line number="352" hits="2"/>
+                <line number="354" hits="2"/>
               </lines>
             </method>
             <method name="getMicroQrVersion" signature="" line-rate="1" branch-rate="0" complexity="1">
@@ -4566,24 +4574,24 @@
             <line number="140" hits="1"/>
             <line number="150" hits="4"/>
             <line number="160" hits="1"/>
-            <line number="182" hits="5"/>
-            <line number="183" hits="5"/>
-            <line number="184" hits="5"/>
-            <line number="185" hits="5"/>
-            <line number="186" hits="5"/>
-            <line number="187" hits="5"/>
-            <line number="188" hits="5"/>
-            <line number="198" hits="1"/>
-            <line number="200" hits="1"/>
-            <line number="201" hits="0"/>
-            <line number="204" hits="1"/>
+            <line number="182" hits="8"/>
+            <line number="183" hits="8"/>
+            <line number="184" hits="8"/>
+            <line number="185" hits="8"/>
+            <line number="186" hits="8"/>
+            <line number="187" hits="8"/>
+            <line number="188" hits="8"/>
+            <line number="198" hits="3"/>
+            <line number="200" hits="3"/>
+            <line number="201" hits="1"/>
+            <line number="204" hits="3"/>
             <line number="205" hits="0"/>
-            <line number="208" hits="1"/>
-            <line number="219" hits="1"/>
-            <line number="220" hits="0"/>
-            <line number="222" hits="1"/>
+            <line number="208" hits="3"/>
+            <line number="219" hits="3"/>
+            <line number="220" hits="1"/>
+            <line number="222" hits="2"/>
             <line number="223" hits="0"/>
-            <line number="225" hits="1"/>
+            <line number="225" hits="2"/>
             <line number="236" hits="4"/>
             <line number="248" hits="1"/>
             <line number="250" hits="1"/>
@@ -4597,12 +4605,12 @@
             <line number="320" hits="1"/>
             <line number="322" hits="1"/>
             <line number="332" hits="4"/>
-            <line number="345" hits="1"/>
+            <line number="345" hits="2"/>
             <line number="346" hits="0"/>
-            <line number="348" hits="1"/>
+            <line number="348" hits="2"/>
             <line number="349" hits="0"/>
-            <line number="352" hits="1"/>
-            <line number="354" hits="1"/>
+            <line number="352" hits="2"/>
+            <line number="354" hits="2"/>
             <line number="364" hits="4"/>
             <line number="376" hits="1"/>
             <line number="378" hits="1"/>
@@ -4641,9 +4649,9 @@
         </class>
       </classes>
     </package>
-    <package name="Model/RecognizeBase64Request.php" line-rate="0.80701754385965" branch-rate="0" complexity="38">
+    <package name="Model/RecognizeBase64Request.php" line-rate="0.8135593220339" branch-rate="0" complexity="41">
       <classes>
-        <class name="Aspose\BarCode\Model\RecognizeBase64Request" filename="Model/RecognizeBase64Request.php" line-rate="0.80701754385965" branch-rate="0" complexity="38">
+        <class name="Aspose\BarCode\Model\RecognizeBase64Request" filename="Model/RecognizeBase64Request.php" line-rate="0.8135593220339" branch-rate="0" complexity="41">
           <methods>
             <method name="swaggerTypes" signature="" line-rate="1" branch-rate="0" complexity="1">
               <lines>
@@ -4677,13 +4685,13 @@
             </method>
             <method name="__construct" signature="?array $data" line-rate="1" branch-rate="0" complexity="5">
               <lines>
-                <line number="167" hits="5"/>
-                <line number="168" hits="5"/>
-                <line number="169" hits="5"/>
-                <line number="170" hits="5"/>
+                <line number="167" hits="6"/>
+                <line number="168" hits="6"/>
+                <line number="169" hits="6"/>
+                <line number="170" hits="6"/>
               </lines>
             </method>
-            <method name="listInvalidProperties" signature="" line-rate="0.6" branch-rate="0" complexity="5">
+            <method name="listInvalidProperties" signature="" line-rate="0.6" branch-rate="0" complexity="7">
               <lines>
                 <line number="180" hits="1"/>
                 <line number="182" hits="1"/>
@@ -4726,68 +4734,70 @@
                 <line number="254" hits="4"/>
               </lines>
             </method>
-            <method name="setFileBase64" signature="$file_base64" line-rate="0.66666666666667" branch-rate="0" complexity="3">
+            <method name="setFileBase64" signature="$file_base64" line-rate="0.75" branch-rate="0" complexity="4">
               <lines>
-                <line number="266" hits="1"/>
-                <line number="267" hits="0"/>
+                <line number="266" hits="2"/>
+                <line number="267" hits="1"/>
                 <line number="269" hits="1"/>
                 <line number="270" hits="0"/>
-                <line number="273" hits="1"/>
-                <line number="275" hits="1"/>
+                <line number="272" hits="1"/>
+                <line number="273" hits="0"/>
+                <line number="276" hits="1"/>
+                <line number="278" hits="1"/>
               </lines>
             </method>
             <method name="getRecognitionMode" signature="" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="285" hits="4"/>
+                <line number="288" hits="4"/>
               </lines>
             </method>
             <method name="setRecognitionMode" signature="$recognition_mode" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="297" hits="1"/>
-                <line number="299" hits="1"/>
+                <line number="300" hits="1"/>
+                <line number="302" hits="1"/>
               </lines>
             </method>
             <method name="getRecognitionImageKind" signature="" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="309" hits="4"/>
+                <line number="312" hits="4"/>
               </lines>
             </method>
             <method name="setRecognitionImageKind" signature="$recognition_image_kind" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="321" hits="1"/>
-                <line number="323" hits="1"/>
+                <line number="324" hits="1"/>
+                <line number="326" hits="1"/>
               </lines>
             </method>
             <method name="offsetExists" signature="$offset" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="335" hits="1"/>
+                <line number="338" hits="1"/>
               </lines>
             </method>
             <method name="offsetGet" signature="$offset" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="348" hits="1"/>
+                <line number="351" hits="1"/>
               </lines>
             </method>
             <method name="offsetSet" signature="$offset, $value" line-rate="1" branch-rate="0" complexity="2">
               <lines>
-                <line number="361" hits="1"/>
-                <line number="362" hits="1"/>
                 <line number="364" hits="1"/>
+                <line number="365" hits="1"/>
+                <line number="367" hits="1"/>
               </lines>
             </method>
             <method name="offsetUnset" signature="$offset" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="377" hits="1"/>
+                <line number="380" hits="1"/>
               </lines>
             </method>
             <method name="__toString" signature="" line-rate="0.83333333333333" branch-rate="0" complexity="2">
               <lines>
-                <line number="387" hits="4"/>
-                <line number="388" hits="4"/>
-                <line number="389" hits="4"/>
                 <line number="390" hits="4"/>
                 <line number="391" hits="4"/>
-                <line number="394" hits="0"/>
+                <line number="392" hits="4"/>
+                <line number="393" hits="4"/>
+                <line number="394" hits="4"/>
+                <line number="397" hits="0"/>
               </lines>
             </method>
           </methods>
@@ -4798,10 +4808,10 @@
             <line number="125" hits="1"/>
             <line number="135" hits="4"/>
             <line number="145" hits="1"/>
-            <line number="167" hits="5"/>
-            <line number="168" hits="5"/>
-            <line number="169" hits="5"/>
-            <line number="170" hits="5"/>
+            <line number="167" hits="6"/>
+            <line number="168" hits="6"/>
+            <line number="169" hits="6"/>
+            <line number="170" hits="6"/>
             <line number="180" hits="1"/>
             <line number="182" hits="1"/>
             <line number="183" hits="0"/>
@@ -4825,30 +4835,32 @@
             <line number="242" hits="1"/>
             <line number="244" hits="1"/>
             <line number="254" hits="4"/>
-            <line number="266" hits="1"/>
-            <line number="267" hits="0"/>
+            <line number="266" hits="2"/>
+            <line number="267" hits="1"/>
             <line number="269" hits="1"/>
             <line number="270" hits="0"/>
-            <line number="273" hits="1"/>
-            <line number="275" hits="1"/>
-            <line number="285" hits="4"/>
-            <line number="297" hits="1"/>
-            <line number="299" hits="1"/>
-            <line number="309" hits="4"/>
-            <line number="321" hits="1"/>
-            <line number="323" hits="1"/>
-            <line number="335" hits="1"/>
-            <line number="348" hits="1"/>
-            <line number="361" hits="1"/>
-            <line number="362" hits="1"/>
+            <line number="272" hits="1"/>
+            <line number="273" hits="0"/>
+            <line number="276" hits="1"/>
+            <line number="278" hits="1"/>
+            <line number="288" hits="4"/>
+            <line number="300" hits="1"/>
+            <line number="302" hits="1"/>
+            <line number="312" hits="4"/>
+            <line number="324" hits="1"/>
+            <line number="326" hits="1"/>
+            <line number="338" hits="1"/>
+            <line number="351" hits="1"/>
             <line number="364" hits="1"/>
-            <line number="377" hits="1"/>
-            <line number="387" hits="4"/>
-            <line number="388" hits="4"/>
-            <line number="389" hits="4"/>
+            <line number="365" hits="1"/>
+            <line number="367" hits="1"/>
+            <line number="380" hits="1"/>
             <line number="390" hits="4"/>
             <line number="391" hits="4"/>
-            <line number="394" hits="0"/>
+            <line number="392" hits="4"/>
+            <line number="393" hits="4"/>
+            <line number="394" hits="4"/>
+            <line number="397" hits="0"/>
           </lines>
         </class>
       </classes>
@@ -5001,9 +5013,9 @@
         </class>
       </classes>
     </package>
-    <package name="Model/ScanBase64Request.php" line-rate="0.82857142857143" branch-rate="0" complexity="24">
+    <package name="Model/ScanBase64Request.php" line-rate="0.83783783783784" branch-rate="0" complexity="26">
       <classes>
-        <class name="Aspose\BarCode\Model\ScanBase64Request" filename="Model/ScanBase64Request.php" line-rate="0.82857142857143" branch-rate="0" complexity="24">
+        <class name="Aspose\BarCode\Model\ScanBase64Request" filename="Model/ScanBase64Request.php" line-rate="0.83783783783784" branch-rate="0" complexity="26">
           <methods>
             <method name="swaggerTypes" signature="" line-rate="1" branch-rate="0" complexity="1">
               <lines>
@@ -5037,10 +5049,10 @@
             </method>
             <method name="__construct" signature="?array $data" line-rate="1" branch-rate="0" complexity="2">
               <lines>
-                <line number="152" hits="5"/>
+                <line number="152" hits="6"/>
               </lines>
             </method>
-            <method name="listInvalidProperties" signature="" line-rate="0.66666666666667" branch-rate="0" complexity="3">
+            <method name="listInvalidProperties" signature="" line-rate="0.66666666666667" branch-rate="0" complexity="4">
               <lines>
                 <line number="162" hits="1"/>
                 <line number="164" hits="1"/>
@@ -5064,44 +5076,46 @@
                 <line number="199" hits="4"/>
               </lines>
             </method>
-            <method name="setFileBase64" signature="$file_base64" line-rate="0.75" branch-rate="0" complexity="2">
+            <method name="setFileBase64" signature="$file_base64" line-rate="0.83333333333333" branch-rate="0" complexity="3">
               <lines>
+                <line number="211" hits="2"/>
                 <line number="212" hits="1"/>
-                <line number="213" hits="0"/>
-                <line number="216" hits="1"/>
-                <line number="218" hits="1"/>
+                <line number="215" hits="1"/>
+                <line number="216" hits="0"/>
+                <line number="219" hits="1"/>
+                <line number="221" hits="1"/>
               </lines>
             </method>
             <method name="offsetExists" signature="$offset" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="230" hits="1"/>
+                <line number="233" hits="1"/>
               </lines>
             </method>
             <method name="offsetGet" signature="$offset" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="243" hits="1"/>
+                <line number="246" hits="1"/>
               </lines>
             </method>
             <method name="offsetSet" signature="$offset, $value" line-rate="1" branch-rate="0" complexity="2">
               <lines>
-                <line number="256" hits="1"/>
-                <line number="257" hits="1"/>
                 <line number="259" hits="1"/>
+                <line number="260" hits="1"/>
+                <line number="262" hits="1"/>
               </lines>
             </method>
             <method name="offsetUnset" signature="$offset" line-rate="1" branch-rate="0" complexity="1">
               <lines>
-                <line number="272" hits="1"/>
+                <line number="275" hits="1"/>
               </lines>
             </method>
             <method name="__toString" signature="" line-rate="0.83333333333333" branch-rate="0" complexity="2">
               <lines>
-                <line number="282" hits="4"/>
-                <line number="283" hits="4"/>
-                <line number="284" hits="4"/>
                 <line number="285" hits="4"/>
                 <line number="286" hits="4"/>
-                <line number="289" hits="0"/>
+                <line number="287" hits="4"/>
+                <line number="288" hits="4"/>
+                <line number="289" hits="4"/>
+                <line number="292" hits="0"/>
               </lines>
             </method>
           </methods>
@@ -5112,7 +5126,7 @@
             <line number="110" hits="1"/>
             <line number="120" hits="4"/>
             <line number="130" hits="1"/>
-            <line number="152" hits="5"/>
+            <line number="152" hits="6"/>
             <line number="162" hits="1"/>
             <line number="164" hits="1"/>
             <line number="165" hits="0"/>
@@ -5125,22 +5139,24 @@
             <line number="186" hits="0"/>
             <line number="188" hits="1"/>
             <line number="199" hits="4"/>
+            <line number="211" hits="2"/>
             <line number="212" hits="1"/>
-            <line number="213" hits="0"/>
-            <line number="216" hits="1"/>
-            <line number="218" hits="1"/>
-            <line number="230" hits="1"/>
-            <line number="243" hits="1"/>
-            <line number="256" hits="1"/>
-            <line number="257" hits="1"/>
+            <line number="215" hits="1"/>
+            <line number="216" hits="0"/>
+            <line number="219" hits="1"/>
+            <line number="221" hits="1"/>
+            <line number="233" hits="1"/>
+            <line number="246" hits="1"/>
             <line number="259" hits="1"/>
-            <line number="272" hits="1"/>
-            <line number="282" hits="4"/>
-            <line number="283" hits="4"/>
-            <line number="284" hits="4"/>
+            <line number="260" hits="1"/>
+            <line number="262" hits="1"/>
+            <line number="275" hits="1"/>
             <line number="285" hits="4"/>
             <line number="286" hits="4"/>
-            <line number="289" hits="0"/>
+            <line number="287" hits="4"/>
+            <line number="288" hits="4"/>
+            <line number="289" hits="4"/>
+            <line number="292" hits="0"/>
           </lines>
         </class>
       </classes>

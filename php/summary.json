@@ -1,13 +1,13 @@
 {
   "format": "cobertura",
   "report": "cobertura.xml",
-  "percent": 80.4,
-  "covered": 2100,
-  "total": 2612,
+  "percent": 80.69,
+  "covered": 2114,
+  "total": 2620,
   "threshold": 80.0,
   "sdk": "php",
   "repository": "aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-PHP",
-  "commit": "c70dcf054c7fe3ad13d45ea70279271cc8f0bc1b",
-  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-PHP/actions/runs/46877801591",
-  "published_at": "2026-12-02T12:07:30Z"
+  "commit": "7fba70f5c86de93c8dc12428a05faceba087e41b",
+  "run_url": "https://github.com/aspose-barcode-cloud/Aspose.BarCode-Cloud-SDK-for-PHP/actions/runs/46893374477",
+  "published_at": "2026-12-02T13:38:01Z"
 }
