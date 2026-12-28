@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE coverage SYSTEM "http://cobertura.sourceforge.net/xml/coverage-04.dtd">
-<coverage line-rate="0.80687022900763" branch-rate="0" lines-covered="2114" lines-valid="2620" branches-covered="0" branches-valid="0" complexity="1273" version="0.4" timestamp="1796218668">
+<coverage line-rate="0.80687022900763" branch-rate="0" lines-covered="2114" lines-valid="2620" branches-covered="0" branches-valid="0" complexity="1273" version="0.4" timestamp="1798444972">
   <sources>
     <source>/home/runner/work/Aspose.BarCode-Cloud-SDK-for-PHP/Aspose.BarCode-Cloud-SDK-for-PHP/src/Aspose/BarCode</source>
   </sources>
